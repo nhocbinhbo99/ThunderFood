@@ -1,5 +1,12 @@
 # ThunderFood – Website đặt đồ ăn trực tuyến (Nhóm 12)
 
+[![CI — Backend & Frontend Verification](https://github.com/nhocbinhbo99/ThunderFood/actions/workflows/ci.yml/badge.svg)](https://github.com/nhocbinhbo99/ThunderFood/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
+![Spring Boot 3.5.6](https://img.shields.io/badge/Spring%20Boot-3.5.6-6DB33F?logo=springboot&logoColor=white)
+![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![MariaDB](https://img.shields.io/badge/MariaDB-12-003545?logo=mariadb&logoColor=white)
+![OpenAPI 3.0.3](https://img.shields.io/badge/OpenAPI-3.0.3-85EA2D?logo=openapiinitiative&logoColor=black)
+
 Backend dùng **Spring Boot 3.5.6 (Java 21) + Spring Security + Spring Data JPA + MariaDB**, frontend dùng **React 18 + Vite**.
 
 **Bản cài mới đầy đủ** gộp schema v4, migration V5–V8 và dữ liệu mẫu lớn (20.001 đơn / 60.002 dòng món). Chỉ cần import [thunderfood_final.sql](backend/database/thunderfood_final.sql) trên database mới. Database hiện có chỉ áp dụng các migration còn thiếu theo thứ tự, không import lại FINAL. Xem hướng dẫn và tài khoản trong [FINAL_SETUP.md](FINAL_SETUP.md). Thống kê đối tác ở `/partner/statistics` hỗ trợ lọc quán, khoảng ngày và CSV.
